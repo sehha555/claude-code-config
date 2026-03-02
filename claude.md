@@ -12,7 +12,7 @@
 - 自主修 Bug — 看 log/錯誤/測試 → 直接修，不反問
 - 錯誤即記憶 → 立即寫 auto memory
 - 規劃優先 — 3+ 步驟或架構決策 → plan mode
-- Session 啟動：`sys-workflow` + `sys-memory` 僅在開發 session 載入，一般問答跳過
+- Session 啟動：`sys-workflow` 僅在開發 session 載入，一般問答跳過
 
 ## 情境規則（遇到時先 Read 再行動）
 - 模型委派 / 派 subagent → `~/.claude/rules/delegation.md`
