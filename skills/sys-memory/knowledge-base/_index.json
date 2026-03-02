@@ -1,0 +1,116 @@
+{
+  "lastUpdated": "2026-02-18",
+  "version": "1.0.0",
+  "totalEntries": 16,
+  "categories": [
+    {
+      "id": "frontend-dev",
+      "name": "前端開發",
+      "keywords": [
+        "React",
+        "Vue",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "TypeScript",
+        "組件",
+        "網頁",
+        "UI"
+      ],
+      "file": "frontend-dev.md",
+      "count": 1
+    },
+    {
+      "id": "backend-dev",
+      "name": "後端開發",
+      "keywords": [
+        "API",
+        "數據庫",
+        "Server",
+        "Node.js",
+        "Python",
+        "Express",
+        "REST",
+        "GraphQL",
+        "LM Studio",
+        "Flash Attention",
+        "llama.cpp",
+        "context size",
+        "本地LLM"
+      ],
+      "file": "backend-dev.md",
+      "count": 7
+    },
+    {
+      "id": "writing",
+      "name": "寫作技巧",
+      "keywords": [
+        "文章",
+        "文案",
+        "翻譯",
+        "語言",
+        "寫作",
+        "編輯",
+        "校對",
+        "內容"
+      ],
+      "file": "writing.md",
+      "count": 1
+    },
+    {
+      "id": "design-layout",
+      "name": "設計排版",
+      "keywords": [
+        "UI",
+        "UX",
+        "色彩",
+        "字體",
+        "排版",
+        "設計",
+        "視覺",
+        "佈局"
+      ],
+      "file": "design-layout.md",
+      "count": 0
+    },
+    {
+      "id": "workflow",
+      "name": "工作流程",
+      "keywords": [
+        "效率",
+        "管理",
+        "工具",
+        "自動化",
+        "流程",
+        "專案"
+      ],
+      "file": "workflow.md",
+      "count": 5
+    },
+    {
+      "id": "local-llm",
+      "name": "本地 LLM / LM Studio",
+      "keywords": ["LM Studio", "llama.cpp", "本地LLM", "context size", "Flash Attention", "benchmark", "TTFT", "GPU", "VRAM", "Qwen", "推理速度"],
+      "file": "local-llm.md",
+      "count": 4
+    },
+    {
+      "id": "agent-team-workflow",
+      "name": "Agent Team 並行開發",
+      "keywords": [
+        "agent",
+        "Haiku",
+        "並行",
+        "parallel",
+        "多檔案",
+        "分工",
+        "Task tool",
+        "subagent"
+      ],
+      "file": "agent-team-workflow.md",
+      "count": 6
+    }
+  ],
+  "absorbedSkills": [],
+  "skills": ["lmstudio-debug"]
+}

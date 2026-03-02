@@ -1,0 +1,21 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "permissions": {
+    "allow": []
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash(git commit*)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -c \"git diff --cached --name-only | grep -qiE '\\.(env|key|secret|pem|credentials)' && echo 'BLOCKED: Sensitive file staged!' && exit 1 || exit 0\""
+          }
+        ]
+      }
+    ]
+  }
+}
